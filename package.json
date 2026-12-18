@@ -35,7 +35,7 @@
     "@capacitor/ios": "^9.0.0",
     "@capacitor/share": "^9.0.0",
     "@capacitor/status-bar": "^9.0.0",
-    "@capawesome/capacitor-file-picker": "8.0.2",
+    "@capawesome/capacitor-file-picker": "9.0.0",
     "@ionic/angular": "^8.0.0",
     "capacitor-plugin-scanbot-sdk": "10.0.0",
     "ionicons": "8.0.13",
