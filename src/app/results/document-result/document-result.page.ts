@@ -178,6 +178,7 @@ export class DocumentResultPage implements OnInit {
         pdfConfiguration: pdfConfiguration,
         ocrConfiguration: ocrConfiguration,
       });
+      await this.utils.dismissLoader();
       /**
        * Handle the result by displaying an action sheet
        */
@@ -211,10 +212,11 @@ export class DocumentResultPage implements OnInit {
         documentUuid: this.document.uuid,
         tiffGeneratorParameters: tiffGeneratorParameters,
       });
+      await this.utils.dismissLoader();
       /**
        * Handle the result by displaying an action sheet
        */
-      await this.fileUtils.openPdfFile(tiffFileUri);
+      await this.fileUtils.openTiffFile(tiffFileUri);
     } catch (e: any) {
       await this.utils.showErrorAlert(e.message);
     } finally {
