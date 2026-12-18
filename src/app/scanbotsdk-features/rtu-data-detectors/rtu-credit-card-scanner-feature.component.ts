@@ -42,7 +42,7 @@ export class RtuCreditCardScannerFeature extends ScanbotSdkFeatureComponent {
 
       // Modify the action bar
       configuration.actionBar.flipCameraButton.visible = false;
-      configuration.actionBar.flashButton.activeForegroundColor = Colors.scanbotRed;
+      configuration.actionBar.torchButton.activeForegroundColor = Colors.scanbotRed;
 
       // Configure other parameters as needed.
 
