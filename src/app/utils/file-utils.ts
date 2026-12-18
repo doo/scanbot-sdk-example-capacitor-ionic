@@ -71,7 +71,13 @@ export class FileUtils {
   }
 
   private async shareFile(fileURI: string) {
-    await Share.share({ files: [fileURI] });
+    try {
+      await Share.share({ files: [fileURI] });
+    } catch (e: any) {
+      if (!/cancel/i.test(e?.message ?? '')) {
+        throw e;
+      }
+    }
   }
 
   private async openFile(fileURI: string) {
